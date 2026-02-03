@@ -1,0 +1,8 @@
+
+{
+  "name": "MiyahMap NGO Dashboard",
+  "description": "A dashboard for NGO workers to monitor water and power status in war-torn cities, manage reports, send broadcasts, and generate audio summaries.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
